@@ -1,4 +1,5 @@
 * 안드로이드 LED 전광판 앱의 기본 동작과 유사해야 한다.
+* [https://www.youtube.com/watch?v=tLgdOuyLL-w&feature=youtu.be](https://www.youtube.com/watch?v=tLgdOuyLL-w&feature=youtu.be)
 
 ### Save/Load
 * down 버튼을 누르면 json 파일로 입력 옵션이 저장된다.
